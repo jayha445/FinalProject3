@@ -314,5 +314,5 @@ st.write('''[nba_api](https://github.com/swar/nba_api): An unofficial, open-sour
 st.write('''All data belongs to the NBA [NBA.com Terms of Use](https://www.nba.com/termsofuse).''')
 st.link_button(
   'Source code for visualizations',
-  'link'
+  'https://github.com/jayha445/FinalProject3/blob/main/streamlit_app.py'
 )
